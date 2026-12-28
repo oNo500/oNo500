@@ -54,11 +54,11 @@
 <!--START_SECTION:waka-->
 
 ```txt
-Other        19 hrs 20 mins        ████████░░░░░░░░░░░░░░░░░   32.17 %
-Markdown     18 hrs 44 mins        ███████▓░░░░░░░░░░░░░░░░░   31.17 %
-TypeScript   6 hrs 39 mins         ██▓░░░░░░░░░░░░░░░░░░░░░░   11.07 %
-JavaScript   5 hrs 10 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   08.60 %
-Python       3 hrs 27 mins         █▒░░░░░░░░░░░░░░░░░░░░░░░   05.75 %
+Markdown     18 hrs 24 mins        ████████▓░░░░░░░░░░░░░░░░   34.75 %
+Other        12 hrs 51 mins        ██████░░░░░░░░░░░░░░░░░░░   24.26 %
+TypeScript   6 hrs 39 mins         ███░░░░░░░░░░░░░░░░░░░░░░   12.57 %
+JavaScript   4 hrs 50 mins         ██▒░░░░░░░░░░░░░░░░░░░░░░   09.13 %
+Python       3 hrs 27 mins         █▓░░░░░░░░░░░░░░░░░░░░░░░   06.52 %
 ```
 
 <!--END_SECTION:waka-->
